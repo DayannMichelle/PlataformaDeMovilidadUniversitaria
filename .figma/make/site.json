@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Plataforma universitaria para que estudiantes consulten y guarden rutas, horarios y puntos de acceso, mientras administradores gestionan la información de movilidad.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
